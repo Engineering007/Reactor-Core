@@ -1,0 +1,6 @@
+(version 1)
+# E-79: pad-to-pad gaps of fine-pitch parts (LGA-14 at 0.5 mm pitch: 0.15 mm; HSOIC-8 pad to exposed pad: 0.166 mm)
+# come from the manufacturer land patterns. Tracks and everything else keep the 0.2 mm net class clearance.
+(rule "pad to pad gap"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad'")
+  (constraint clearance (min 0.15mm)))
